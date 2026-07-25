@@ -1,0 +1,6 @@
+{
+  "name": "Nexora AI",
+  "description": "AI Business Operating System for Small and Medium Businesses - Inventory, Sales, Customers, Ledger, Reports & AI Copilot",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
